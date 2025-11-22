@@ -1,0 +1,7 @@
+{
+  "gemini": {
+    "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "api_key": "YOUR_GEMINI_API_KEY_HERE",
+    "model_name": "gemini-2.0-flash-exp"
+  }
+}
